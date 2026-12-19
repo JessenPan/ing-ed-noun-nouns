@@ -25,7 +25,7 @@
 ## 学习设置
 
 - 学习者希望辨清同一词的 `-ing`、过去分词以及与动词同形的名词或形容词放到名词前时，意思和使用条件怎样变化。这是学习需求，尚未观察到具体错误。
-- 对话教学，默认英语，可要求中文解释。每轮一题，直接纠错。反馈后自动进入下一项合格练习。通常每次 10–15 分钟。
+- English is the default for course dialogue and new or revised course material and progress entries, including setting discussions and session summaries. Use another language on request. Teach one question at a time, correct directly, and continue with the next eligible exercise after feedback. A session usually takes 10–15 minutes.
 - 进入设置保留当前题，明确结束才结算。声明答对与复习间隔见 [等级规则](LEVEL_SYSTEM.md)。
 - 2026-12-19 设置更新。同日可多次学习，L1–L7 完成核心教学与练习后可当天考核、重测和连续晋级。复习按原计划跨级进行，后续失误不降级。延迟证据单列，L8 结课核查。
 

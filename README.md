@@ -1,59 +1,61 @@
-# 名词前用哪种形式？ · Noun Modifier Lab
+# Noun Modifier Lab
 
-把中心名词留在原处，只换前面的词，听者脑中的画面会怎么变？这门对话课练习从意思选形式，也练习读到短语时还原意思。
+Keep the head noun and change the word before it. How does that change what the listener understands? In this dialogue-based course, you practice choosing a form to express a meaning and working out the meaning of a phrase you read.
 
-| 想表达的意思 | 过程中的动作 | 发生过的动作或结果 | 与动词同形的词 |
+| Head noun | Action in progress | Earlier action or result | Word with the same form as the verb |
 | --- | --- | --- | --- |
-| 门 | a slowly **opening** door 正在慢慢打开的门 | a newly **opened** door 刚被打开的门 | an **open** door 开着的门，`open` 是形容词 |
-| 树叶 | **falling** leaves 正往下落的叶子 | **fallen** leaves 已经落下的叶子 | **fall** leaves 秋天的树叶，`fall` 在美式英语里是季节名词 |
+| door | a slowly **opening** door | a newly **opened** door | an **open** door. Here, *open* is an adjective. |
+| leaves | **falling** leaves | **fallen** leaves | **fall** leaves. Here, *fall* names the season in American English. |
 
-`fall leaves` 可以还在枝头，`fallen leaves` 则已经落下。只换一个词，听者得到的信息就变了。你说的“动词加 `-ed`”在课里叫**过去分词**，也包括 `fallen`、`broken`、`written` 等不规则形式。
+**Fall leaves** may still be on the branches. **Fallen leaves** have already dropped. The course uses the term **past participle** for both regular forms such as *opened* and irregular forms such as *fallen*, *broken*, and *written*.
 
-再看 `a sleeping child` 和 `a sleeping bag`。孩子在睡觉，睡袋供人睡觉。两个 `-ing` 长得一样，和后面名词的关系却不同。所以每次先问 **“我在说什么东西，想告诉对方它的哪一点？”** 再核对英语里有没有这种说法。每组只练自然成立的搭配。
+In **a sleeping child**, the child is asleep. In **a sleeping bag**, the bag is for sleeping in. Start by asking what the head noun refers to and what you want to say about it. Then check which combinations sound natural in English.
 
-## 直接开始
+## Start the study
 
-在本项目的对话里说 **`start the study`** 或 **开始学习**。第一次从短诊断开始，每次只出一道题。正常学习用英语，想听中文时直接说“用中文解释”。一次约 10–15 分钟，可以随时停下。
+Say **`start the study`** in a conversation for this project. Your first session begins with a short diagnostic, one question at a time. Sessions usually take 10–15 minutes, and you can pause at any time.
 
-| 指令 | 作用 |
+English is the default for teaching, prompts, examples, feedback, setting discussions, summaries, and new or revised course material and progress entries. You can request Chinese or another language when you need it. Chinese equivalents of the study commands also work.
+
+| Command | What it does |
 | --- | --- |
-| `start the study` / 开始学习 | 开始诊断，已有进度时从记录接着学 |
-| `continue the study` / 继续学习 | 恢复上次未完成的题目和上下文 |
-| `setting mode` / 设置模式 | 暂停出题，调整规则，保留断点 |
-| `end the study` / 结束学习 | 保存进度，跨次回看错误，安排后续练习和复习 |
-| `I understand this, go ahead this time`、`I have mastered it, go ahead` 或明确同义表达 | 在 Study 中用来回答当前题时，记为“声明答对”（correct by declaration），按该题正常答对处理，保留下次复习并继续下一道合格题 |
+| `start the study` | Start the diagnostic or resume from the current record. |
+| `continue the study` | Resume the pending question and its context, or start from the saved next step. |
+| `setting mode` | Pause questions, preserve your place, and adjust study settings. |
+| `end the study` | Save progress, review patterns across sessions, and schedule follow-up practice. |
+| `I understand this, go ahead this time` or `I have mastered it, go ahead` | When used to answer the current question in Study mode, record it as correct by declaration, keep the next review scheduled, and continue to the next eligible question. Clear equivalents also work. |
 
-## 学习路线
+## Course route
 
-| Level | 要解决的问题 | 练习场景 |
+| Level | What you work on | Practice settings |
 | --- | --- | --- |
-| 0 | 目前在哪一步会混淆？ | 选词、解释、短阅读、独立写一句话 |
-| 1 | 同一个名词，怎样区分过程、结果、状态和类别？ | 厨房、门、秋景 |
-| 2 | 谁引起反应，谁有感受，谁受到动作影响？ | 发言、讲解、退货 |
-| 3 | `-ing` 是在描述动作、用途，还是设计特点？ | 露营、家具、搬家 |
-| 4 | 什么时候用同形名词？什么时候保留 `-ing`？ | 睡眠、工作变更、赛车 |
-| 5 | 什么时候直接用形容词？过去分词又多说了什么？ | 衣物、清洁、空容器 |
-| 6 | 三种写法是否都成立？什么时候要换个说法？ | 出版物、玻璃破碎、来访 |
-| 7 | 同一词换场景、同一名词换修饰语，能否说清差异？ | 改写、歧义和个人易错点 |
-| 8 | 没有词形提示时能否自己选对、说对、隔段时间还会用？ | 混合阅读、真实消息、长期复习 |
+| 0 | Identify where you currently get stuck. | Word choice, explanations, short readings, and writing a sentence independently |
+| 1 | Distinguish process, result, state, and category with the same head noun. | Kitchen, doors, and autumn scenes |
+| 2 | Identify who causes a reaction, who feels it, and who or what undergoes an action. | Talks, explanations, and returns |
+| 3 | Distinguish actions, purposes, and design features expressed by `-ing`. | Camping, furniture, and moving house |
+| 4 | Choose between a noun with the same form as the verb and an `-ing` modifier. | Sleep, workplace changes, and racing |
+| 5 | Choose an adjective or a past participle based on what you know about the state and how it came about. | Clothing, cleaning, and empty containers |
+| 6 | Decide which forms work and when to rephrase. | Publications, broken glass, and visitors |
+| 7 | Explain how meaning changes when the context or modifier changes. | Rewriting, ambiguity, and recurring difficulties |
+| 8 | Choose and use a natural form without hints, including after a delay. | Mixed reading, everyday messages, and long-term review |
 
-每个核心对比都会经历语境辨析、实际表达和延迟复习。独立作答与看过示范后的改正分开记录。升级看理解和使用证据，XP 只记录练习成果。
+Each core contrast includes interpretation in context, active use, and delayed review. Independent answers and guided corrections are recorded separately. Advancement depends on evidence of understanding and use. XP tracks practice results.
 
-**当天可以继续学，也可以连续晋级。** L1–L7 学完本级核心内容并完成练习，就能用新情境参加独立综合考核。通过后立即进入下一级。复习日期只限制对应知识点的复习，原计划跨级保留。以后复习答错会针对性强化，不降级。L8 结课时仍需核对全部 18 组的延迟提取表现。
+At Levels 1–7, once you complete the core lessons and practice for a level, you can take an independent assessment in fresh contexts. Passing moves you up immediately, and you can advance more than once on the same day. Scheduled reviews carry across levels. A missed review answer leads to targeted practice while you retain your level. Level 8 completion requires delayed retrieval evidence for all 18 core contrasts.
 
-同一天可多次学习。用 `start the study` 恢复未结束的会话时，沿用本次已用的复习名额。先结束再开始会开启新会话，每次最多复习四项。晋级考核不占复习名额。
+You can study more than once per day. Resuming an open session preserves its review count. Ending a session and starting again opens a new session with up to four review items. Promotion assessments use no review slots.
 
 ## Learning progress
 
-**2026-12-19 · Level 0 · Mission 1 · 待开始**
+**2026-12-19 · Level 0 · Mission 1 — Meaning and form · Setting mode**
 
-已初始化。尚未做诊断，已完成 0 次学习，0 XP。你提到的混淆是选课方向，具体难点等第一次作答后再判断。当前没有待答题或到期复习。
+The course is ready to begin. You have completed 0 sessions and earned 0 XP. The diagnostic will establish the baseline. There are currently no pending questions or reviews due. The first study session begins with D1.
 
-## 项目索引
+## Project files
 
-- [课程路线与诊断](COURSE_PLAN.md) 和 [升级与复习规则](LEVEL_SYSTEM.md)
-- [18 组核心对比](MODIFIER_INVENTORY.md) 和 [用法、例句与迁移练习](MODIFIER_USES.md)
-- [学习记录和复习队列](LEARNING_RECORD.md) 和 [已结束的学习日志](SESSION_LOG.md)
-- [教学约定](AGENTS.md) 和 [语法与词典依据](SOURCE_NOTES.md)
+- [Course plan and diagnostic](COURSE_PLAN.md) and [level and review rules](LEVEL_SYSTEM.md)
+- [Inventory of 18 core contrasts](MODIFIER_INVENTORY.md) and [usage notes, examples, and transfer practice](MODIFIER_USES.md)
+- [Learning record and review queue](LEARNING_RECORD.md) and [completed session log](SESSION_LOG.md)
+- [Teaching instructions](AGENTS.md) and [grammar and dictionary sources](SOURCE_NOTES.md)
 
-想保留首次诊断的效果，直接用开始指令即可。课程路线中含教师用的判读要点。
+For a fresh diagnostic, use the start command before reading the teacher notes in the course plan.
