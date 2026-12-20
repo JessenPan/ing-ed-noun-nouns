@@ -17,6 +17,8 @@ Say **`start the study`** in a conversation for this project. Your first session
 
 English is the default for teaching, prompts, examples, feedback, setting discussions, summaries, and new or revised course material and progress entries. You can request Chinese or another language when you need it. Chinese equivalents of the study commands also work.
 
+Because the learner's first language is Mandarin Chinese, feedback may include a short Chinese bridge when English and Chinese organize roles, processes, results, states, purposes, categories, or ambiguity differently. The English prompt and main correction remain primary.
+
 | Command | What it does |
 | --- | --- |
 | `start the study` | Start the diagnostic or resume from the current record. |
@@ -39,17 +41,17 @@ English is the default for teaching, prompts, examples, feedback, setting discus
 | 7 | Explain how meaning changes when the context or modifier changes. | Rewriting, ambiguity, and recurring difficulties |
 | 8 | Choose and use a natural form without hints, including after a delay. | Mixed reading, everyday messages, and long-term review |
 
-Each core contrast includes interpretation in context, active use, and delayed review. Independent answers and guided corrections are recorded separately. Advancement depends on evidence of understanding and use. XP tracks practice results.
+Each core contrast includes interpretation in context, active use, and delayed review. Independent answers, declared-correct answers, and guided corrections are recorded separately. Level exit uses fresh independent evidence and an 85% cumulative assessment default. Long-term mastery continues through spaced reviews after promotion. XP tracks practice results.
 
-At Levels 1–7, once you complete the core lessons and practice for a level, you can take an independent assessment in fresh contexts. Passing moves you up immediately, and you can advance more than once on the same day. Scheduled reviews carry across levels. A missed review answer leads to targeted practice while you retain your level. Level 8 completion requires delayed retrieval evidence for all 18 core contrasts.
+At Levels 1–7, once you complete the core lessons and practice for a level, you can take an independent assessment in fresh contexts. Passing moves you up immediately, and you can advance more than once on the same day. Scheduled reviews carry across levels. A missed review answer leads to a shorter interval and targeted practice while you retain your level. Level 8 completion requires delayed retrieval evidence for all 18 core contrasts, followed by `L8 Maintenance`.
 
-You can study more than once per day. Resuming an open session preserves its review count. Ending a session and starting again opens a new session with up to four review items. Promotion assessments use no review slots.
+You can study more than once per day. Resuming an open session preserves its review count. Ending a session and starting again opens a new session with up to four due review items. A review completed today is skipped by later starts on the same date. Once today's due items are complete, study continues with the current level's new content. Promotion assessments use no review slots.
 
 ## Learning progress
 
-**2026-12-19 · Level 0 · Mission 1 — Meaning and form · Setting mode**
+**2026-12-20 · Level 0 · Mission 1 — Meaning and form · Setting mode**
 
-The course is ready to begin. You have completed 0 sessions and earned 0 XP. The diagnostic will establish the baseline. There are currently no pending questions or reviews due. The first study session begins with D1.
+The course is ready to begin. You have completed 0 sessions and earned 0 XP. Chinese-background feedback support has been enabled without changing the course framework. The diagnostic will establish the baseline. There are currently no pending questions or reviews due. The first study session begins with D1.
 
 ## Project files
 

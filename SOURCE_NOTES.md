@@ -33,6 +33,15 @@
 
 本项目只借鉴已有学习项目的文件分工、对话节奏和记录方法。18 组对比是一套起始教学清单，不声称统计覆盖率。复习间隔和升级阈值是可调整的教学设置，词典资料不负责证明这些数值。
 
+## 学习科学依据
+
+- Cepeda et al. (2006) 的分布式练习元分析表明，最佳间隔与目标保持时间共同变化。因此本课程的 1、3、7、14、30、60、120、180 天是可调整的默认队列，而不是固定科学常数。参见 [Psychological Bulletin](https://doi.org/10.1037/0033-2909.132.3.354)。
+- Karpicke and Roediger (2008) 说明重复提取比重复学习更能支持长期保持。Dunlosky et al. (2013) 将 practice testing 和 distributed practice 评为高效学习技术。参见 [Science](https://doi.org/10.1126/science.1152408) 和 [Psychological Science in the Public Interest](https://doi.org/10.1177/1529100612453266)。
+- Rawson and Dunlosky (2011) 的 successive relearning 研究支持跨多个学习会话安排重复成功提取。具体次数在本课程中作为可审计政策，依据目标、题型和错误率调整。参见 [Journal of Memory and Language](https://doi.org/10.1016/j.jml.2011.03.003)。
+- Mastery learning 的实践综述常以 80%–90% 作为形成性掌握范围，并强调目标对齐、纠正和等价题复测。本课程选择 85% 作为综合准出的默认阈值。参见 [A Practical Review of Mastery Learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC10159400/)。
+
+本课程把“等级准出”和“单项长期掌握”分开。等级准出允许同日完成，以免新内容被复习队列阻塞。长期掌握要求跨日期的独立提取，并继续进入 due-based maintenance。声明答对保留为学习证据，但不能替代独立提取的最低要求。
+
 遇到未收录表达，先保存原句和学习者想表达的意思。核对中心名词、修饰词的具体词性、完整搭配和适用语境。若不同地区或专业有其他自然表达，说明适用边界。现有资料不足时标为待核对，暂停把这个争议点当作单选题计分，继续其他合格练习。
 
 确认需要增补后，同步更新 [核心清单](MODIFIER_INVENTORY.md)、[用法手册](MODIFIER_USES.md)、[路线](COURSE_PLAN.md) 和 [覆盖记录](LEARNING_RECORD.md)，登记首教、练习、延迟迁移、来源和核对日期。若改变课程规模或评估要求，同步 [首页](README.md) 和 [等级规则](LEVEL_SYSTEM.md)。
